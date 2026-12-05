@@ -1,0 +1,6 @@
+albums/
+tonies.toml
+.venv/
+venv/
+__pycache__/
+*.pyc

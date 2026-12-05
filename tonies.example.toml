@@ -1,0 +1,17 @@
+# Copy to tonies.toml and run: python cli.py sync
+# `name` must match the Creative-Tonie's name in the Tonies app exactly.
+# Per tonie use ONE of: playlist (YouTube ID or URL), urls (list, order is kept) or folder (local audio files).
+
+[[tonie]]
+name = "Bedtime"
+playlist = "PLmR3bjwQNCDfW7DcheXqKe_99CbHBkkjt"
+
+[[tonie]]
+name = "Party"
+urls = [
+    "https://www.youtube.com/watch?v=4g9b3iARhSg",  # Das rote Pferd
+]
+
+# [[tonie]]
+# name = "Audiobook"
+# folder = "/path/to/my/audiobook"
